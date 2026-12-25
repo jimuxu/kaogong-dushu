@@ -1,0 +1,44 @@
+name: Bug 反馈
+description: 报告无法使用、数据错误、同步失败等问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 发生了什么？你期望发生什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请按步骤写清楚，越具体越好
+      placeholder: |
+        1. 打开 …
+        2. 点击 …
+        3. 出现 …
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 环境
+      description: 设备、系统、浏览器、部署方式（Docker/本地/在线）、版本
+      placeholder: iPadOS 18 / Safari；Docker Compose 部署；v0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / 截图
+      description: 相关日志、浏览器控制台报错、截图（注意打码个人信息和 Token）
+    validations: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我已确认不是我的网络/账号问题，且搜索过现有 Issues
+          required: true
